@@ -35,8 +35,8 @@ public class CategoryService {
      return mapper.toDto(response);
     }
 
-    public void deleteCategory(String name) {
-        Optional<Category> response=repository.findByName(name);
+    public void deleteCategory(Integer id) {
+        Optional<Category> response=repository.findById(id);
         if(response.isPresent()) {
            repository.delete(response.get());
           // return mapper.toDto(response.get());

@@ -22,6 +22,7 @@ public class Product extends BaseEntity {
     @Column(length = 2000) private String description;
     @Column(nullable = false, unique = true) private String sku;
     @Column(nullable = false) private BigDecimal basePrice;
+    private String imageUrl;
     private BigDecimal minPrice;
     private BigDecimal maxPrice;
     private int stock;
